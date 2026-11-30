@@ -38,14 +38,19 @@ paths:
           schema:
             type: string
           required: false
-          description: The last name of the Nobel Prize winner to get information about
+          description: >-
+            The last name of the Nobel Prize winner to get information about
+            (accents optional: Schrodinger matches Schrödinger)
           example: Einstein
         - name: category
           in: query
           schema:
             type: string
           required: false
-          description: The category of the Nobel Prize to get information about
+          description: >-
+            The category of the Nobel Prize to get information about (official
+            names like Physiology or Medicine and Economic Sciences are
+            accepted)
           example: Physics
         - name: year
           in: query
