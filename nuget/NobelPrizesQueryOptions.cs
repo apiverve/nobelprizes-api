@@ -17,13 +17,13 @@ namespace APIVerve.API.NobelPrizes
         public string Firstname { get; set; }
 
         /// <summary>
-        /// The last name of the Nobel Prize winner to get information about
+        /// The last name of the Nobel Prize winner to get information about (accents optional: Schrodinger matches Schrödinger)
         /// </summary>
         [JsonProperty("lastname")]
         public string Lastname { get; set; }
 
         /// <summary>
-        /// The category of the Nobel Prize to get information about
+        /// The category of the Nobel Prize to get information about (official names like Physiology or Medicine and Economic Sciences are accepted)
         /// </summary>
         [JsonProperty("category")]
         public string Category { get; set; }
