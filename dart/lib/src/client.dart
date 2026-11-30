@@ -50,8 +50,8 @@ final _formatPatterns = {
 ///
 /// Parameters:
 /// * [firstname] - The first name of the Nobel Prize winner to get information about
-/// * [lastname] - The last name of the Nobel Prize winner to get information about
-/// * [category] - The category of the Nobel Prize to get information about
+/// * [lastname] - The last name of the Nobel Prize winner to get information about (accents optional: Schrodinger matches Schrödinger)
+/// * [category] - The category of the Nobel Prize to get information about (official names like Physiology or Medicine and Economic Sciences are accepted)
 /// * [year] - The year of the Nobel Prize to get information about [min: 1901, max: 2030]
 class NobelprizesClient {
   final String apiKey;

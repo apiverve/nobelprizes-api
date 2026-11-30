@@ -80,7 +80,7 @@ class NobelprizesDataNobelprizesItem {
   String? died;
   String? countryborn;
   String? countrybornCode;
-  String? born city;
+  String? bornCity;
   String? diedCountry;
   String? diedCountryCode;
   String? diedCity;
@@ -99,7 +99,7 @@ class NobelprizesDataNobelprizesItem {
     this.died,
     this.countryborn,
     this.countrybornCode,
-    this.born city,
+    this.bornCity,
     this.diedCountry,
     this.diedCountryCode,
     this.diedCity,
@@ -119,7 +119,7 @@ class NobelprizesDataNobelprizesItem {
       died: json['died'],
       countryborn: json['countryborn'],
       countrybornCode: json['countrybornCode'],
-      born city: json['born city'],
+      bornCity: json['born city'],
       diedCountry: json['diedCountry'],
       diedCountryCode: json['diedCountryCode'],
       diedCity: json['diedCity'],
