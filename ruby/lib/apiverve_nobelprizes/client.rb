@@ -10,7 +10,7 @@ module APIVerve
     #
     # @example Basic usage
     #   client = APIVerve::Nobelprizes::Client.new(api_key: "your_api_key")
-    #   response = client.execute({ firstname: "Albert", lastname: "Einstein", category: "Physics", year: 1921 })
+    #   response = client.execute({ firstname: "Albert", lastname: "Einstein", category: "Physics", year: 1921, limit: 25 })
     #   puts response
     #
     # @see https://apiverve.com/marketplace/nobelprizes?utm_source=ruby&utm_medium=referral&utm_content=readme
@@ -19,7 +19,7 @@ module APIVerve
       DEFAULT_TIMEOUT = 30
 
       # Validation rules for parameters
-      VALIDATION_RULES = { 'firstname' => { type: 'string', required: false }, 'lastname' => { type: 'string', required: false }, 'category' => { type: 'string', required: false }, 'year' => { type: 'integer', required: false, min: 1901, max: 2030 } }
+      VALIDATION_RULES = { 'firstname' => { type: 'string', required: false }, 'lastname' => { type: 'string', required: false }, 'category' => { type: 'string', required: false }, 'year' => { type: 'integer', required: false, min: 1901, max: 2030 }, 'limit' => { type: 'integer', required: false, min: 1, max: 50 } }
 
       # Format validation patterns
       FORMAT_PATTERNS = {

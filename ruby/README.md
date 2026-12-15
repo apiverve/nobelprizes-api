@@ -39,7 +39,8 @@ response = client.execute({
   firstname: "Albert",
   lastname: "Einstein",
   category: "Physics",
-  year: 1921
+  year: 1921,
+  limit: 25
 })
 
 # Print the response
@@ -51,7 +52,7 @@ puts response
 
 ```ruby
 begin
-  response = client.execute({ firstname: "Albert", lastname: "Einstein", category: "Physics", year: 1921 })
+  response = client.execute({ firstname: "Albert", lastname: "Einstein", category: "Physics", year: 1921, limit: 25 })
   puts response["data"]
 rescue APIVerve::Nobelprizes::ValidationError => e
   puts "Validation error: #{e.errors.join(', ')}"
@@ -79,6 +80,7 @@ client = APIVerve::Nobelprizes::Client.new(
   "error": null,
   "data": {
     "count": 1,
+    "totalMatches": 1,
     "filteredOn": [
       "firstName",
       "lastName",
