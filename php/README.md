@@ -31,7 +31,8 @@ $response = $client->execute([
     'firstname' => 'Albert',
     'lastname' => 'Einstein',
     'category' => 'Physics',
-    'year' => 1921
+    'year' => 1921,
+    'limit' => 25
 ]);
 
 // Print the response
@@ -47,7 +48,7 @@ use APIVerve\Nobelprizes\Exceptions\APIException;
 use APIVerve\Nobelprizes\Exceptions\ValidationException;
 
 try {
-    $response = $client->execute(['firstname' => 'Albert', 'lastname' => 'Einstein', 'category' => 'Physics', 'year' => 1921]);
+    $response = $client->execute(['firstname' => 'Albert', 'lastname' => 'Einstein', 'category' => 'Physics', 'year' => 1921, 'limit' => 25]);
     print_r($response['data']);
 } catch (ValidationException $e) {
     echo "Validation error: " . implode(', ', $e->getErrors());
@@ -75,6 +76,7 @@ $client = new Client(
   "error": null,
   "data": {
     "count": 1,
+    "totalMatches": 1,
     "filteredOn": [
       "firstName",
       "lastName",

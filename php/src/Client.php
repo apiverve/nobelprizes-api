@@ -15,7 +15,7 @@ use APIVerve\Nobelprizes\Exceptions\ValidationException;
  * @example Basic usage
  * ```php
  * $client = new Client('your_api_key');
- * $response = $client->execute(['firstname' => 'Albert', 'lastname' => 'Einstein', 'category' => 'Physics', 'year' => 1921]);
+ * $response = $client->execute(['firstname' => 'Albert', 'lastname' => 'Einstein', 'category' => 'Physics', 'year' => 1921, 'limit' => 25]);
  * print_r($response);
  * ```
  *
@@ -37,7 +37,8 @@ class Client
         'firstname' => ['type' => 'string', 'required' => false],
         'lastname' => ['type' => 'string', 'required' => false],
         'category' => ['type' => 'string', 'required' => false],
-        'year' => ['type' => 'integer', 'required' => false, 'min' => 1901, 'max' => 2030]
+        'year' => ['type' => 'integer', 'required' => false, 'min' => 1901, 'max' => 2030],
+        'limit' => ['type' => 'integer', 'required' => false, 'min' => 1, 'max' => 50]
     ];
 
     /**
