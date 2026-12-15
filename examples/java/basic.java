@@ -17,6 +17,7 @@ public class BasicExample {
         parameters.put(&quot;firstname&quot;, &quot;Albert&quot;);
         parameters.put(&quot;lastname&quot;, &quot;Einstein&quot;);
         parameters.put(&quot;category&quot;, &quot;Physics&quot;);
+        parameters.put(&quot;limit&quot;, 25);
 
             // Execute the API request
             APIResponse response = client.execute(parameters);

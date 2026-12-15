@@ -59,6 +59,15 @@ paths:
           required: false
           description: The year of the Nobel Prize to get information about
           example: 1921
+        - name: limit
+          in: query
+          schema:
+            type: integer
+          required: false
+          description: >-
+            Maximum number of laureates to return, 1 to 50. Defaults to 10, or
+            to the whole year when year is given
+          example: 25
       responses:
         '200':
           description: Successful Response
@@ -81,6 +90,7 @@ paths:
                 error: null
                 data:
                   count: 1
+                  totalMatches: 1
                   filteredOn:
                     - firstName
                     - lastName

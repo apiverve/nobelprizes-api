@@ -33,7 +33,8 @@ async function callNobelPrizesAPI() {
         const params = new URLSearchParams({
             firstname: 'Albert',
             lastname: 'Einstein',
-            category: 'Physics'
+            category: 'Physics',
+            limit: 25
         });
 
         const response = await fetch(`https://api.apiverve.com/v1/nobelprizes?${params}`, {
@@ -56,7 +57,7 @@ callNobelPrizesAPI();
 ### Using cURL
 
 ```bash
-curl -X GET "https://api.apiverve.com/v1/nobelprizes?firstname=Albert&lastname=Einstein&category=Physics" \
+curl -X GET "https://api.apiverve.com/v1/nobelprizes?firstname=Albert&lastname=Einstein&category=Physics&limit=25" \
   -H "x-api-key: YOUR_API_KEY_HERE"
 ```
 
@@ -214,6 +215,7 @@ A real response from the Nobel Prizes API:
   "error": null,
   "data": {
     "count": 1,
+    "totalMatches": 1,
     "filteredOn": [
       "firstName",
       "lastName",

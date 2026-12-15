@@ -17,7 +17,8 @@ async function callNobelPrizesAPI() {
     const params &#x3D; new URLSearchParams({
             firstname: &#x27;Albert&#x27;,
             lastname: &#x27;Einstein&#x27;,
-            category: &#x27;Physics&#x27;
+            category: &#x27;Physics&#x27;,
+            limit: 25
         });
 
     const response = await fetch(`${API_URL}?${params}`, {

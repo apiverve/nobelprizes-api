@@ -18,7 +18,7 @@ def call_nobelprizes_api():
     """
     try:
         # Query parameters
-        params &#x3D; {&#x27;firstname&#x27;: &#x27;Albert&#x27;, &#x27;lastname&#x27;: &#x27;Einstein&#x27;, &#x27;category&#x27;: &#x27;Physics&#x27;}
+        params &#x3D; {&#x27;firstname&#x27;: &#x27;Albert&#x27;, &#x27;lastname&#x27;: &#x27;Einstein&#x27;, &#x27;category&#x27;: &#x27;Physics&#x27;, &#x27;limit&#x27;: 25}
 
         headers = {
             'x-api-key': API_KEY
