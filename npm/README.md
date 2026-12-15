@@ -60,7 +60,8 @@ var query = {
   firstname: "Albert",
   lastname: "Einstein",
   category: "Physics",
-  year: 1921
+  year: 1921,
+  limit: 25
 };
 
 api.execute(query, function (error, data) {
@@ -83,7 +84,8 @@ var query = {
   firstname: "Albert",
   lastname: "Einstein",
   category: "Physics",
-  year: 1921
+  year: 1921,
+  limit: 25
 };
 
 api.execute(query)
@@ -107,7 +109,8 @@ async function makeRequest() {
   firstname: "Albert",
   lastname: "Einstein",
   category: "Physics",
-  year: 1921
+  year: 1921,
+  limit: 25
 };
 
     try {
@@ -129,6 +132,7 @@ async function makeRequest() {
   "error": null,
   "data": {
     "count": 1,
+    "totalMatches": 1,
     "filteredOn": [
       "firstName",
       "lastName",

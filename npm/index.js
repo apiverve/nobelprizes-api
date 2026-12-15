@@ -30,7 +30,7 @@ class nobelprizesWrapper {
         this.baseURL = 'https://api.apiverve.com/v1/nobelprizes';
 
         // Validation rules for parameters (generated from schema)
-        this.validationRules = {"firstname":{"type":"string","required":false},"lastname":{"type":"string","required":false},"category":{"type":"string","required":false},"year":{"type":"integer","required":false,"min":1901,"max":2030}};
+        this.validationRules = {"firstname":{"type":"string","required":false},"lastname":{"type":"string","required":false},"category":{"type":"string","required":false},"year":{"type":"integer","required":false,"min":1901,"max":2030},"limit":{"type":"integer","required":false,"min":1,"max":50}};
     }
 
     /**

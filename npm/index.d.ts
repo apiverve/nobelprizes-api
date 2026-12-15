@@ -25,9 +25,10 @@ declare module '@apiverve/nobelprizes' {
 
 
   interface NobelPrizesData {
-      count:       number | null;
-      filteredOn:  (null | string)[];
-      nobelPrizes: { [key: string]: null | string }[];
+      count:        number | null;
+      totalMatches: number | null;
+      filteredOn:   (null | string)[];
+      nobelPrizes:  { [key: string]: null | string }[];
   }
 
   export default class nobelprizesWrapper {
