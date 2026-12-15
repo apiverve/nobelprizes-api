@@ -63,7 +63,8 @@ class Program
             Firstname = "Albert",
             Lastname = "Einstein",
             Category = "Physics",
-            Year = 1921
+            Year = 1921,
+            Limit = 25
         };
 
         // Make the API call
@@ -130,7 +131,8 @@ public class Example
             Firstname = "Albert",
             Lastname = "Einstein",
             Category = "Physics",
-            Year = 1921
+            Year = 1921,
+            Limit = 25
         };
 
         var response = await apiClient.ExecuteAsync(queryOptions);
@@ -165,7 +167,8 @@ public class Example
             Firstname = "Albert",
             Lastname = "Einstein",
             Category = "Physics",
-            Year = 1921
+            Year = 1921,
+            Limit = 25
         };
 
         var response = apiClient.Execute(queryOptions);
@@ -205,7 +208,8 @@ public class Example
             Firstname = "Albert",
             Lastname = "Einstein",
             Category = "Physics",
-            Year = 1921
+            Year = 1921,
+            Limit = 25
         };
 
         try
@@ -264,7 +268,8 @@ public class Example
             Firstname = "Albert",
             Lastname = "Einstein",
             Category = "Physics",
-            Year = 1921
+            Year = 1921,
+            Limit = 25
         };
 
         try
@@ -308,7 +313,8 @@ var queryOptions = new NobelPrizesQueryOptions {
     Firstname = "Albert",
     Lastname = "Einstein",
     Category = "Physics",
-    Year = 1921
+    Year = 1921,
+    Limit = 25
 };
 
 var response = await apiClient.ExecuteAsync(queryOptions);
@@ -337,7 +343,8 @@ var queryOptions = new NobelPrizesQueryOptions {
     Firstname = "Albert",
     Lastname = "Einstein",
     Category = "Physics",
-    Year = 1921
+    Year = 1921,
+    Limit = 25
 };
 
 var response = await apiClient.ExecuteAsync(queryOptions);
@@ -358,7 +365,8 @@ var queryOptions = new NobelPrizesQueryOptions {
     Firstname = "Albert",
     Lastname = "Einstein",
     Category = "Physics",
-    Year = 1921
+    Year = 1921,
+    Limit = 25
 };
 
 var response = await apiClient.ExecuteAsync(queryOptions);
@@ -373,7 +381,8 @@ var queryOptions = new NobelPrizesQueryOptions {
     Firstname = "Albert",
     Lastname = "Einstein",
     Category = "Physics",
-    Year = 1921
+    Year = 1921,
+    Limit = 25
 };
 
 using (var apiClient = new NobelPrizesAPIClient("[YOUR_API_KEY]"))
@@ -394,6 +403,7 @@ using (var apiClient = new NobelPrizesAPIClient("[YOUR_API_KEY]"))
   "error": null,
   "data": {
     "count": 1,
+    "totalMatches": 1,
     "filteredOn": [
       "firstName",
       "lastName",

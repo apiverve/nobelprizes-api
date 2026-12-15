@@ -33,5 +33,11 @@ namespace APIVerve.API.NobelPrizes
         /// </summary>
         [JsonProperty("year")]
         public int? Year { get; set; }
+
+        /// <summary>
+        /// Maximum number of laureates to return, 1 to 50. Defaults to 10, or to the whole year when year is given
+        /// </summary>
+        [JsonProperty("limit")]
+        public int? Limit { get; set; }
     }
 }

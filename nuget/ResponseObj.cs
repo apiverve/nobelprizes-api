@@ -35,6 +35,9 @@ namespace APIVerve.API.NobelPrizes
         [JsonProperty("count")]
         public long? Count { get; set; }
 
+        [JsonProperty("totalMatches")]
+        public long? TotalMatches { get; set; }
+
         [JsonProperty("filteredOn")]
         public string[] FilteredOn { get; set; }
 

@@ -70,7 +70,8 @@ namespace APIVerve.API.NobelPrizes
             { "firstname", new ValidationRule { Type = "string", Required = false } },
             { "lastname", new ValidationRule { Type = "string", Required = false } },
             { "category", new ValidationRule { Type = "string", Required = false } },
-            { "year", new ValidationRule { Type = "integer", Required = false, Min = 1901, Max = 2030 } }
+            { "year", new ValidationRule { Type = "integer", Required = false, Min = 1901, Max = 2030 } },
+            { "limit", new ValidationRule { Type = "integer", Required = false, Min = 1, Max = 50 } }
         };
 
         /// <summary>Format validation patterns</summary>
