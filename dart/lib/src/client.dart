@@ -53,6 +53,7 @@ final _formatPatterns = {
 /// * [lastname] - The last name of the Nobel Prize winner to get information about (accents optional: Schrodinger matches Schrödinger)
 /// * [category] - The category of the Nobel Prize to get information about (official names like Physiology or Medicine and Economic Sciences are accepted)
 /// * [year] - The year of the Nobel Prize to get information about [min: 1901, max: 2030]
+/// * [limit] - Maximum number of laureates to return, 1 to 50. Defaults to 10, or to the whole year when year is given [min: 1, max: 50]
 class NobelprizesClient {
   final String apiKey;
   final String baseUrl;
@@ -64,6 +65,7 @@ class NobelprizesClient {
     'lastname': ValidationRule(type: 'string', required: false),
     'category': ValidationRule(type: 'string', required: false),
     'year': ValidationRule(type: 'integer', required: false, min: 1901, max: 2030),
+    'limit': ValidationRule(type: 'integer', required: false, min: 1, max: 50),
   };
 
   NobelprizesClient(this.apiKey, {

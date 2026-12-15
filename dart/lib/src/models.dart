@@ -57,17 +57,20 @@ class PremiumInfo {
 
 class NobelprizesData {
   num? count;
+  num? totalMatches;
   List<String>? filteredOn;
   List<NobelprizesDataNobelprizesItem>? nobelPrizes;
 
   NobelprizesData({
     this.count,
+    this.totalMatches,
     this.filteredOn,
     this.nobelPrizes,
   });
 
   factory NobelprizesData.fromJson(Map<String, dynamic> json) => NobelprizesData(
       count: json['count'],
+      totalMatches: json['totalMatches'],
       filteredOn: (json['filteredOn'] as List?)?.cast<String>(),
       nobelPrizes: (json['nobelPrizes'] as List?)?.map((e) => NobelprizesDataNobelprizesItem.fromJson(e)).toList(),
     );
@@ -138,12 +141,14 @@ class NobelprizesRequest {
   String? lastname;
   String? category;
   int? year;
+  int? limit;
 
   NobelprizesRequest({
     this.firstname,
     this.lastname,
     this.category,
     this.year,
+    this.limit,
   });
 
   Map<String, dynamic> toJson() => {
@@ -151,5 +156,6 @@ class NobelprizesRequest {
       if (lastname != null) 'lastname': lastname,
       if (category != null) 'category': category,
       if (year != null) 'year': year,
+      if (limit != null) 'limit': limit,
     };
 }

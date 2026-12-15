@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_nobelprizes: ^1.2.7
+  apiverve_nobelprizes: ^1.2.8
 ```
 
 Then run:
@@ -37,7 +37,8 @@ void main() async {
       'firstname': 'Albert',
       'lastname': 'Einstein',
       'category': 'Physics',
-      'year': 1921
+      'year': 1921,
+      'limit': 25
     });
 
     print('Status: ${response.status}');
@@ -56,6 +57,7 @@ void main() async {
   "error": null,
   "data": {
     "count": 1,
+    "totalMatches": 1,
     "filteredOn": [
       "firstName",
       "lastName",
